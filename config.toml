@@ -52,5 +52,6 @@ build-mode = "apk"
 arch = "arm64-v8a"
 patches-source = "RookieEnough/De-Vanced"
 rv-brand = "DeVanced"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/facebook-2/facebook/"
+uptodown-dlurl = "https://facebook.en.uptodown.com/android"
+gplay-dlurl = "com.facebook.katana"
 enable-update-checks = true
