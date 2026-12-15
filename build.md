@@ -20,3 +20,8 @@ Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp
 [Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
+
+Skipped:  
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
+Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
+Patches: crimera/piko/patches-3.13.0-dev.2.mpp    
