@@ -53,10 +53,12 @@ enable-update-checks = true
 
 [Facebook]
 app-name = "Facebook"
-build-mode = "apk"
 arch = "arm64-v8a"
-pkg-name = "com.facebook.katana"
-patches-source = "RookieEnough/De-Vanced"
-rv-brand = "DeVanced"
-direct-dlurl = "https://github.com/Azerdt/revanced-builds/releases/download/stock-apks/com.facebook.katana_580.0.0.51.74-475019301_minAPI30.arm64-v8a.360.400.420.480dpi._apkmirror.com.apk"
+build-mode = "apk"
+direct-dlurl = "https://github.com/Azerdt/revanced-builder/releases/download/stock-apks/com.facebook.katana_566.0.0.51.74-475014401_minAPI30(arm64-v8a,360,400,420,480dpi)_apkmirror.com.apk"
 enable-update-checks = true
+patches-source = "RookieEnough/De-Vanced"
+pkg-name = "com.facebook.katana"
+rv-brand = "DeVanced"
+version = "566.0.0.51.74"
+
