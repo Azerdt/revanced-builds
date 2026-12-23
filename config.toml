@@ -52,6 +52,7 @@ included-patches = "'NewX: Restore Twitter branding'"
 enable-update-checks = true
 
 [Facebook]
+enabled = false
 app-name = "Facebook"
 arch = "arm64-v8a"
 build-mode = "apk"
